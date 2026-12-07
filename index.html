@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>O mesmo método aparece em vários cenários, e cada cenário admite vários métodos</title>
+<!--
+  Figura para a AF1 do módulo VIS (FADVW, UAb): uma figura que mostre o que o artigo defende.
+  Artigo: Lam, H., Bertini, E., Isenberg, P., Plaisant, C., & Carpendale, S. (2012).
+  Empirical studies in information visualization: Seven scenarios.
+  IEEE Transactions on Visualization and Computer Graphics, 18(9), 1520–1536.
+  https://doi.org/10.1109/TVCG.2011.279
+  Dados: títulos dos parágrafos das secções 6.1.3 a 6.7.3 (pp. 1525-1531).
+  Feita com D3 v7.9.2.
+-->
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.2/dist/d3.min.js"></script>
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<div class="card">
+  <h1>O mesmo método aparece em vários cenários, e cada cenário admite vários métodos</h1>
+  <div id="chart"></div>
+  <div id="tabela" class="sr-only"></div>
+  <p class="note">Cada ponto colorido é um título de parágrafo da secção de métodos e exemplos do cenário (pp. 1525-1531).</p>
+  <p class="note">Os três títulos que juntam dois métodos contam nas duas colunas, e "Análise de registos" junta "Log analysis" e "Field logs".</p>
+  <p class="note">Fonte: Lam, H., Bertini, E., Isenberg, P., Plaisant, C., &amp; Carpendale, S. (2012). Empirical studies in information visualization: Seven scenarios. <i>IEEE Transactions on Visualization and Computer Graphics</i>, <i>18</i>(9), 1520–1536. https://doi.org/10.1109/TVCG.2011.279</p>
+</div>
+<div class="tooltip" id="tooltip" role="tooltip"></div>
+
+<script src="js/dados.js"></script>
+<script src="js/figura.js"></script>
+</body>
+</html>
